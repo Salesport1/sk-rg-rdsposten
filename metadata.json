@@ -1,0 +1,6 @@
+{
+  "name": "Skärgårdsposten",
+  "description": "Deliver letters and packages across a Stockholm-inspired archipelago city by foot, cargo bike, postal truck, and mail boat—stepping inside cafés, cornershops, and apartment lobbies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
